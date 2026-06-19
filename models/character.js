@@ -27,5 +27,5 @@ const characterSchema = new mongoose.Schema({
     }
 }, { timestamps: true });
 
-module.exports = mongoose.model("Character", characterSchema);
+module.exports = mongoose.model("character", characterSchema);
 
