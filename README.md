@@ -48,6 +48,7 @@ Each character contains:
 * GET `/characters/:id`
 * PUT `/characters/:id`
 * DELETE `/characters/:id`
+```
 
 ## Project Structure
 
@@ -71,5 +72,5 @@ HarryPotterCharacterManagementSystem
 * Character House Statistics
 * Frontend Integration
 
-
-Akhila
+## Backend Deployment
+https://harrypotter-tsni.onrender.com
