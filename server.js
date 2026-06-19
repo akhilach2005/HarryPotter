@@ -9,7 +9,7 @@ const multer = require("multer");
 const cloudinary = require("cloudinary").v2;
 const { CloudinaryStorage } = require("multer-storage-cloudinary");
 
-const Character = require("./models/Character");
+const Character = require("./models/character");
 
 const app = express();
 
